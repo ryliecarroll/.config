@@ -1,0 +1,36 @@
+# General options
+spacing = 1
+padding = 0
+hide_ascii = false
+prefer_small_ascii = true
+separator = "  "
+key_color = "#FFFFFF"
+separator_color = "#FFFFFF"
+
+# Box section
+[box]
+visible = true
+
+# Box inner margin
+[box.inner_margin]
+x = 1
+y = 1
+
+
+[custom_ascii]
+path = "~/.config/macchina/themes/build.txt"
+
+# Keys section
+[keys]
+host = ""
+kernel = ""
+distro = ""
+de = ""
+packages = ""
+shell = "󰬡"
+terminal = ""
+machine = ""
+cpu = ""
+memory = ""
+
+

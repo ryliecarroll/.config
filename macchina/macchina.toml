@@ -1,0 +1,4 @@
+theme = "build"
+
+show = ["Host", "Kernel", "Distribution", "DesktopEnvironment", "Packages", "Shell", "Terminal", "Machine", "Processor", "Memory"]
+
